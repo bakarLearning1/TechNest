@@ -33,9 +33,7 @@ public class clsDataConnection
 
     private string GetConnectionString()
     {
-        System.Net.WebClient client = new System.Net.WebClient();
-        string downloadString = client.DownloadString("http://localhost:5000/");
-        return downloadString;
+        return "Data Source=v00egd00002l.lec-admin.dmu.ac.uk;Initial Catalog=p2902362;User ID=p2902362;Password=teamliquid123456;TrustServerCertificate=True;";
     }
 
     public string GetDBName()
